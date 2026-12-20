@@ -15,6 +15,15 @@
   ![CMake](https://img.shields.io/badge/CMake-3.16%2B-064F8C?style=for-the-badge&logo=cmake)
   ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
+  <br/>
+
+  ## 📥 Download Revolif
+
+  [![Download for Windows](https://img.shields.io/badge/%E2%AC%87%20Download-Revolif%20Installer%20for%20Windows-2ea44f?style=for-the-badge&logo=windows)](https://github.com/Yazdaan-Ali2006/Revolif/releases/latest)
+
+  **Ready-to-use installer. No building or setup needed.**
+  Download the zip from the latest release, extract it, and run the installer.
+
 </div>
 
 ---
@@ -159,12 +168,6 @@ Revolif/
 
 ---
 
-## 📥 Download
-
-Don't want to build from source? Download the ready-to-use Windows installer from the [Releases page](https://github.com/Yazdaan-Ali2006/Revolif/releases/latest).
-
----
-
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -246,8 +249,8 @@ mingw32-make
 
 Built by:
 
-- **Yazdaan Ali Mirza   https://github.com/Yazdaan-Ali2006** 
 - **Ataifa Faisal       https://github.com/AtaifaFaisal87** 
+- **Yazdaan Ali Mirza   https://github.com/Yazdaan-Ali2006** 
 
 ### 🧪 Tested By
 
