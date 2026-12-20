@@ -159,6 +159,12 @@ Revolif/
 
 ---
 
+## 📥 Download
+
+Don't want to build from source? Download the ready-to-use Windows installer from the [Releases page](https://github.com/Yazdaan-Ali2006/Revolif/releases/latest).
+
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -240,8 +246,8 @@ mingw32-make
 
 Built by:
 
-- **Ataifa Faisal       https://github.com/AtaifaFaisal87** 
 - **Yazdaan Ali Mirza   https://github.com/Yazdaan-Ali2006** 
+- **Ataifa Faisal       https://github.com/AtaifaFaisal87** 
 
 ### 🧪 Tested By
 
