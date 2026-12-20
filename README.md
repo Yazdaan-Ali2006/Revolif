@@ -17,13 +17,23 @@
 
   <br/>
 
+   <br/>
+
   ## 📥 Download Revolif
 
-  [![Download for Windows](https://img.shields.io/badge/%E2%AC%87%20Download-Revolif%20Installer%20for%20Windows-2ea44f?style=for-the-badge&logo=windows)](https://github.com/Yazdaan-Ali2006/Revolif/releases/latest)
-
   **Ready-to-use installer. No building or setup needed.**
-  Download the zip from the latest release, extract it, and run the installer.
 
+  [![Download for Windows](https://img.shields.io/badge/%E2%AC%87%20Download-Revolif%20for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Yazdaan-Ali2006/Revolif/releases/latest)
+
+  ![Version](https://img.shields.io/github/v/release/Yazdaan-Ali2006/Revolif?style=flat-square&label=Latest&color=blueviolet)
+  ![Downloads](https://img.shields.io/github/downloads/Yazdaan-Ali2006/Revolif/total?style=flat-square&label=Downloads&color=orange)
+  ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+  | 1️⃣ Download | 2️⃣ Run | 3️⃣ Enjoy |
+  |:---:|:---:|:---:|
+  | Click the green button above and get the latest installer | Open `Revolif-Setup` and follow the steps | Launch Revolif and align your life ✨ |
+
+  <sub>🛡️ Windows SmartScreen may show a warning because the installer is not code-signed. Click **More info → Run anyway**.</sub>
 </div>
 
 ---
@@ -248,9 +258,8 @@ mingw32-make
 ## 👥 Authors
 
 Built by:
-
-- **Ataifa Faisal       https://github.com/AtaifaFaisal87** 
 - **Yazdaan Ali Mirza   https://github.com/Yazdaan-Ali2006** 
+- **Ataifa Faisal       https://github.com/AtaifaFaisal87** 
 
 ### 🧪 Tested By
 
